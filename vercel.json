@@ -1,5 +1,6 @@
 {
-  "buildCommand": "npm install -g pnpm@10 && pnpm install --no-frozen-lockfile && pnpm --filter @workspace/ezcash-show run build",
+  "installCommand": "npm install -g pnpm@10 && pnpm install --no-frozen-lockfile",
+  "buildCommand": "pnpm --filter @workspace/ezcash-show run build",
   "outputDirectory": "artifacts/ezcash-show/dist/public",
   "framework": null,
   "rewrites": [
